@@ -25,7 +25,7 @@ class Page2Fragment : Fragment() {
         } ?: throw Exception("Invalid Activity")
 
         val v = inflater.inflate(R.layout.page2_fragment, container, false)
-        val valueView = v.findViewById<TextView>(R.id.textView)
+        val valueView = v.findViewById<TextView>(R.id.dateNote)
         val clearAll = v.findViewById<TextView>(R.id.clearButton)
         val textBox = v.findViewById<EditText>(R.id.editMultiLine)
         val addNotes = v.findViewById<TextView>(R.id.addNoteButton)
@@ -46,6 +46,7 @@ class Page2Fragment : Fragment() {
             if (storageText.isEmpty()){
                 Toast.makeText(requireContext(), "The notes is empty. Please enter text properly",
                     Toast.LENGTH_SHORT).show()
+
             } else {
                 val notes = sharedPref.getString("notes","[]") ?: "[]"
                 val date = valueView.text.toString()
