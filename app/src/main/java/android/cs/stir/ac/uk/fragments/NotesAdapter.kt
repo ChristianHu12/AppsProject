@@ -40,7 +40,7 @@ class NotesAdapter (
 
         dialog.show()
 
-        val dialogBox = (280 * context.resources.displayMetrics.density).toInt()
-        dialog.window?.setLayout(dialogBox,dialogBox)
+        val dialogBox = ( context.resources.displayMetrics.widthPixels * 0.85).toInt()
+        dialog.window?.setLayout(dialogBox, ViewGroup.LayoutParams.WRAP_CONTENT)
     }
 }

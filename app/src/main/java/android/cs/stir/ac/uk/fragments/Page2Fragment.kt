@@ -29,9 +29,16 @@ class Page2Fragment : Fragment() {
         val clearAll = v.findViewById<TextView>(R.id.clearButton)
         val textBox = v.findViewById<EditText>(R.id.editMultiLine)
         val addNotes = v.findViewById<TextView>(R.id.addNoteButton)
+        val clearAllNotes = v.findViewById<TextView>(R.id.clearAllNotesButton)
         val sharedPref = requireContext().getSharedPreferences("notes_store", Context.MODE_PRIVATE)
         clearAll.setOnClickListener {
             textBox.text.clear()
+        }
+
+        clearAllNotes.setOnClickListener {
+            sharedPref.edit().clear().apply()
+            Toast.makeText(requireContext(), "Cleared all notes!",
+                Toast.LENGTH_SHORT).show()
         }
 
 

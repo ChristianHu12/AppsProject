@@ -6,18 +6,14 @@
     android:orientation="vertical"
     android:padding="16dp">
 
-    <EditText
-        android:id="@+id/editValue"
-        android:layout_width="match_parent"
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="163dp"
         android:layout_height="wrap_content"
-        android:hint="Enter text to transfer" />
-
-    <Button
-        android:id="@+id/vbutton"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="Send to Fragment 2" />
+        android:fontFamily="sans-serif-condensed"
+        android:paddingBottom="50dp"
+        android:text="Pick a date!"
+        android:textSize="34sp" />
 
     <Button
         android:id="@+id/dateButton"

@@ -18,10 +18,16 @@
         android:id="@+id/editMultiLine"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="200dp"
-        android:ems="10"
+        android:layout_marginTop="150dp"
         android:gravity="start|top"
+        android:hint="Enter Text"
         android:inputType="textMultiLine" />
+
+    <Button
+        android:id="@+id/clearAllNotesButton"
+        android:layout_width="170dp"
+        android:layout_height="wrap_content"
+        android:text="Clear All Notes" />
 
     <LinearLayout
         android:layout_width="wrap_content"
@@ -40,6 +46,7 @@
             android:layout_width="167dp"
             android:layout_height="wrap_content"
             android:text="Confirm" />
+
     </LinearLayout>
 
 </LinearLayout>

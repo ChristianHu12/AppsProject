@@ -23,13 +23,8 @@ class Page1Fragment : Fragment() {
         } ?: throw Exception("Invalid Activity")
 
         val view = inflater.inflate(R.layout.page1_fragment, container, false)
-        val but = view.findViewById<Button>(R.id.vbutton)
-        val value = view.findViewById<EditText>(R.id.editValue)
 
 
-        but.setOnClickListener {
-            viewModel.value.setValue(value.text.toString())
-        }
 
         val dateButton = view.findViewById<Button>(R.id.dateButton)
         dateButton.setOnClickListener {
@@ -45,8 +40,6 @@ class Page1Fragment : Fragment() {
                     val correctMonth = monthPicked + 1
                     // cuz kotlin puts dates starting from 0 - 11 (0 being january), add plus one so they know and tell
                     val dateLine = "$dayPicked/$correctMonth/$yearPicked"
-
-                    value.setText(dateLine)
 
                     viewModel.value.setValue(dateLine)
 
