@@ -7,6 +7,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
 import android.widget.EditText
+import android.widget.Toast
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
 import java.util.Calendar
@@ -45,6 +46,8 @@ class Page1Fragment : Fragment() {
 
                 }, year, month, day
             )
+            Toast.makeText(requireContext(), "Successfully changed the date",
+                Toast.LENGTH_SHORT).show()
             datePicker.show()
         }
         return view

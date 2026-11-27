@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:layout_marginTop="16dp"
+    android:layout_height="match_parent"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="8dp"
     android:gravity="center"
     android:orientation="vertical"
     android:padding="16dp">
 
     <TextView
         android:id="@+id/dateNote"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Default text"
         android:textSize="20sp" />
@@ -18,32 +19,33 @@
         android:id="@+id/editMultiLine"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="150dp"
+        android:layout_marginTop="32dp"
         android:gravity="start|top"
         android:hint="Enter Text"
-        android:inputType="textMultiLine" />
+        android:inputType="textMultiLine"
+        android:minLines="3" />
 
     <Button
         android:id="@+id/clearAllNotesButton"
-        android:layout_width="170dp"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Clear All Notes" />
 
     <LinearLayout
         android:layout_width="wrap_content"
         android:layout_height="match_parent"
-        android:layout_marginTop="36dp"
+        android:layout_marginTop="12dp"
         android:orientation="horizontal">
 
         <Button
             android:id="@+id/clearButton"
-            android:layout_width="172dp"
+            android:layout_width="140dp"
             android:layout_height="wrap_content"
             android:text="Clear Text" />
 
         <Button
             android:id="@+id/addNoteButton"
-            android:layout_width="167dp"
+            android:layout_width="140dp"
             android:layout_height="wrap_content"
             android:text="Confirm" />
 
