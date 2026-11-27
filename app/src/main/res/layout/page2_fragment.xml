@@ -23,7 +23,8 @@
         android:gravity="start|top"
         android:hint="Enter Text"
         android:inputType="textMultiLine"
-        android:minLines="3" />
+        android:maxLines="3"
+        android:minLines="2" />
 
     <Button
         android:id="@+id/clearAllNotesButton"
