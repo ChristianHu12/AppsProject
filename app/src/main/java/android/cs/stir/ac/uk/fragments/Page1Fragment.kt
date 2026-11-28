@@ -46,8 +46,6 @@ class Page1Fragment : Fragment() {
 
                 }, year, month, day
             )
-            Toast.makeText(requireContext(), "Successfully changed the date",
-                Toast.LENGTH_SHORT).show()
             datePicker.show()
         }
         return view
